@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-30T10:20:25.770799",
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "generation_model": "gpt-6-luna",
+  "reports": {
+    "Openai (gpt-6-luna)": {
+      "NO": {
+        "precision": 0.6753246753246753,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.7938931297709924,
+        "support": 54.0
+      },
+      "YES": {
+        "precision": 0.9130434782608695,
+        "recall": 0.45652173913043476,
+        "f1-score": 0.6086956521739131,
+        "support": 46.0
+      },
+      "accuracy": 0.73,
+      "macro avg": {
+        "precision": 0.7941840767927724,
+        "recall": 0.7097423510466988,
+        "f1-score": 0.7012943909724527,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.7846753246753246,
+        "recall": 0.73,
+        "f1-score": 0.7087022900763358,
+        "support": 100.0
+      }
+    }
+  }
+}

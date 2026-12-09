@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-16T11:13:06.955952",
+  "provider": "gemini",
+  "model": "gemini-3.1-pro-preview",
+  "generation_model": "gemini-3.1-pro-preview",
+  "reports": {
+    "Gemini (gemini-3.1-pro-preview)": {
+      "NO": {
+        "precision": 0.6506024096385542,
+        "recall": 1.0,
+        "f1-score": 0.7883211678832117,
+        "support": 54.0
+      },
+      "YES": {
+        "precision": 1.0,
+        "recall": 0.3695652173913043,
+        "f1-score": 0.5396825396825397,
+        "support": 46.0
+      },
+      "accuracy": 0.71,
+      "macro avg": {
+        "precision": 0.8253012048192772,
+        "recall": 0.6847826086956521,
+        "f1-score": 0.6640018537828757,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.8113253012048193,
+        "recall": 0.71,
+        "f1-score": 0.6739473989109025,
+        "support": 100.0
+      }
+    }
+  }
+}

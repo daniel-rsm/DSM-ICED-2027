@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-30T09:54:22.490112",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "generation_model": "gpt-6.2-sol",
+  "reports": {
+    "Openai (gpt-6.2-sol)": {
+      "NO": {
+        "precision": 0.6428571428571429,
+        "recall": 1.0,
+        "f1-score": 0.782608695652174,
+        "support": 54.0
+      },
+      "YES": {
+        "precision": 1.0,
+        "recall": 0.34782608695652173,
+        "f1-score": 0.5161290322580645,
+        "support": 46.0
+      },
+      "accuracy": 0.7,
+      "macro avg": {
+        "precision": 0.8214285714285714,
+        "recall": 0.6739130434782609,
+        "f1-score": 0.6493688639551192,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.8071428571428573,
+        "recall": 0.7,
+        "f1-score": 0.6600280504908835,
+        "support": 100.0
+      }
+    }
+  }
+}

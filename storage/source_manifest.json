@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "sources": {
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Manuals\\Roborock S8_Robotic Vacuum Cleaner User Manual.pdf": "00050cbf0de5c5a467e6a93c7bf4db4f03ea7f540901e8c7095724684783f73c",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Patents\\EP3231340A1.pdf": "524ce9069ed889ace4b799dbcf7b78c686e24fde98fae350a45114a30a679ff4",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Patents\\EP4011266B1.pdf": "6ff25c5d1fa095dfc8fa52012c30c302f2733a1f8c20e526620d828cc02274a5",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Patents\\EP4292503A1.pdf": "022f1a19c19cf619a16ed3aec94e2fc4fadb0a5221c7db958baeed7728cf37e8",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Patents\\EP4471619A1.pdf": "f713c28a7d408bcc7c7a38070909958757d22f6d8a9bff849250b0b0865b5d13",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Patents\\US20220330773A1.pdf": "e2d5db8f7d76ddfb3422bb11f8339b6c499f3da34cbfd7bfc8ccfca6e55daf6a",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Transcripts\\Transcript_How_Does a Robot Vacuum Cleaner Work.txt": "3e0dfb148aee2c9de944db23f2f4b67e52c358b7e8f73b615b09944147b68880",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Transcripts\\Transcript_Roborock S7 Teardown.txt": "d4489e0c8f33c3a6adac9ab1cd002a39b9ab6c102bded39fd4584f57279e0d47",
+    "C:\\Users\\Rosemann\\Desktop\\PAD2026-main\\Knowledge Source\\Transcripts\\Transcript_The Amazing Engineering behind the Cleaning Robots.txt": "dea7d0db921dcc26f991a256fccde752e688e4d42cfcee9756f764bb0b3e3203"
+  }
+}

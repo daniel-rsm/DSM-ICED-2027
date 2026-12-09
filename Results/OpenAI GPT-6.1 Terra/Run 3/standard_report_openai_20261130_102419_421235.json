@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-11-30T10:24:19.421235",
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "generation_model": "gpt-6.1-terra",
+  "reports": {
+    "Openai (gpt-6.1-terra)": {
+      "NO": {
+        "precision": 0.6162790697674418,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.7571428571428571,
+        "support": 54.0
+      },
+      "YES": {
+        "precision": 0.9285714285714286,
+        "recall": 0.2826086956521739,
+        "f1-score": 0.43333333333333335,
+        "support": 46.0
+      },
+      "accuracy": 0.66,
+      "macro avg": {
+        "precision": 0.7724252491694352,
+        "recall": 0.6320450885668277,
+        "f1-score": 0.5952380952380952,
+        "support": 100.0
+      },
+      "weighted avg": {
+        "precision": 0.7599335548172758,
+        "recall": 0.66,
+        "f1-score": 0.6081904761904763,
+        "support": 100.0
+      }
+    }
+  }
+}
